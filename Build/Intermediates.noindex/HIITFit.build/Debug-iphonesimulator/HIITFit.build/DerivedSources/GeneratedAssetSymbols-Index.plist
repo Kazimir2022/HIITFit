@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>colors</key>
+	<array>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/HIITFit/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACColorNameLaunchscreenBackground</string>
+			<key>relativePath</key>
+			<string>./Launchscreen-background.colorset</string>
+			<key>swiftSymbol</key>
+			<string>launchscreenBackground</string>
+		</dict>
+	</array>
+	<key>images</key>
+	<array>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/HIITFit/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACImageNameStepUp</string>
+			<key>relativePath</key>
+			<string>./step-up.imageset</string>
+			<key>swiftSymbol</key>
+			<string>stepUp</string>
+		</dict>
+	</array>
+	<key>symbols</key>
+	<array/>
+</dict>
+</plist>

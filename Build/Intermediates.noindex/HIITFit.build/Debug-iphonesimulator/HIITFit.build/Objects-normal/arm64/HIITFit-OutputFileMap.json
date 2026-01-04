@@ -1,0 +1,68 @@
+{
+  "" : {
+    "diagnostics" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFit-master.dia",
+    "emit-module-dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFit-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFit-master-emit-module.dia",
+    "swift-dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFit-master.swiftdeps"
+  },
+  "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/HIITFit/ContentView.swift" : {
+    "const-values" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/HIITFit/DateExtension.swift" : {
+    "const-values" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/DateExtension.swiftconstvalues",
+    "dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/DateExtension.d",
+    "diagnostics" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/DateExtension.dia",
+    "index-unit-output-path" : "/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/DateExtension.o",
+    "llvm-bc" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/DateExtension.bc",
+    "object" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/DateExtension.o",
+    "swift-dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/DateExtension.swiftdeps",
+    "swiftmodule" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/DateExtension~partial.swiftmodule"
+  },
+  "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/HIITFit/dfbd.swift" : {
+    "const-values" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/dfbd.swiftconstvalues",
+    "dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/dfbd.d",
+    "diagnostics" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/dfbd.dia",
+    "index-unit-output-path" : "/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/dfbd.o",
+    "llvm-bc" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/dfbd.bc",
+    "object" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/dfbd.o",
+    "swift-dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/dfbd.swiftdeps",
+    "swiftmodule" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/dfbd~partial.swiftmodule"
+  },
+  "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/HIITFit/HIITFitApp.swift" : {
+    "const-values" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFitApp.swiftconstvalues",
+    "dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFitApp.d",
+    "diagnostics" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFitApp.dia",
+    "index-unit-output-path" : "/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFitApp.o",
+    "llvm-bc" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFitApp.bc",
+    "object" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFitApp.o",
+    "swift-dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFitApp.swiftdeps",
+    "swiftmodule" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/HIITFitApp~partial.swiftmodule"
+  },
+  "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/HIITFit/ImageExtension.swift" : {
+    "const-values" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ImageExtension.swiftconstvalues",
+    "dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ImageExtension.d",
+    "diagnostics" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ImageExtension.dia",
+    "index-unit-output-path" : "/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ImageExtension.o",
+    "llvm-bc" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ImageExtension.bc",
+    "object" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ImageExtension.o",
+    "swift-dependencies" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ImageExtension.swiftdeps",
+    "swiftmodule" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/HIITFit.build/Debug-iphonesimulator/HIITFit.build/Objects-normal/arm64/ImageExtension~partial.swiftmodule"
+  }
+}

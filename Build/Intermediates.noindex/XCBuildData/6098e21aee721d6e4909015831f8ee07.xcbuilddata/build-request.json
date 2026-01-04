@@ -1,0 +1,65 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildAndRun"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "fa0eed3222a845399aef6fcdf5f39f45901cbcc5b17a456e1acbe1030626cec0"
+    }
+  ],
+  "containerPath" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/HIITFit.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "arm64",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "platform" : "iphonesimulator",
+      "sdk" : "iphonesimulator18.0",
+      "sdkVariant" : "iphonesimulator",
+      "supportedArchitectures" : [
+        "arm64",
+        "x86_64"
+      ],
+      "targetArchitecture" : "arm64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Products",
+      "derivedDataPath" : "/Users/kazimir/Library/Developer/Xcode/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/kazimir/Library/Developer/Xcode/DerivedData/HIITFit-fdmqvftizmraaybrhcikycqfwtol/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/kazimir/Library/Developer/Xcode/DerivedData/HIITFit-fdmqvftizmraaybrhcikycqfwtol/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/kazimir/Desktop/MyClone/SwiftUI_Apprentice2023_Kodeco/02-planning-a-paged-app/projects/starter/HIITFit/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ASSETCATALOG_FILTER_FOR_DEVICE_MODEL" : "iPhone17,3",
+          "ASSETCATALOG_FILTER_FOR_DEVICE_OS_VERSION" : "18.0",
+          "ASSETCATALOG_FILTER_FOR_THINNING_DEVICE_CONFIGURATION" : "iPhone17,3",
+          "BUILD_ACTIVE_RESOURCES_ONLY" : "YES",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES",
+          "TARGET_DEVICE_IDENTIFIER" : "E4EDADCA-CAFF-47BF-9375-77C2058A791B",
+          "TARGET_DEVICE_MODEL" : "iPhone17,3",
+          "TARGET_DEVICE_OS_VERSION" : "18.0",
+          "TARGET_DEVICE_PLATFORM_NAME" : "iphonesimulator"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}
